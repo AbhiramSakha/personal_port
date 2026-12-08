@@ -1,0 +1,838 @@
+{
+  "username": "AbhiramSakha",
+  "updatedAt": "2026-12-08T16:19:03.018Z",
+  "profile": {
+    "name": "AbhiramSakha",
+    "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
+    "public_repos": 48,
+    "followers": 5,
+    "following": 0,
+    "contributions": 1660,
+    "html_url": "https://github.com/AbhiramSakha",
+    "total_stars": 21
+  },
+  "languages": [
+    {
+      "name": "Jupyter Notebook",
+      "pct": 18,
+      "count": 7,
+      "color": "bg-orange-500"
+    },
+    {
+      "name": "Python",
+      "pct": 18,
+      "count": 7,
+      "color": "bg-blue-500"
+    },
+    {
+      "name": "HTML",
+      "pct": 16,
+      "count": 6,
+      "color": "bg-emerald-400"
+    },
+    {
+      "name": "CSS",
+      "pct": 13,
+      "count": 5,
+      "color": "bg-purple-400"
+    },
+    {
+      "name": "TypeScript",
+      "pct": 11,
+      "count": 4,
+      "color": "bg-sky-400"
+    },
+    {
+      "name": "Other",
+      "pct": 24,
+      "count": 9,
+      "color": "bg-gray-400"
+    }
+  ],
+  "repositories": [
+    {
+      "name": "FMML_Project_and_Labs",
+      "displayName": "FMML Project & Labs",
+      "description": "Machine Learning project and lab submissions covering supervised/unsupervised learning, neural networks, and model evaluation techniques.",
+      "tech": [
+        "Python",
+        "Jupyter",
+        "scikit-learn",
+        "NumPy",
+        "Pandas"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/FMML_Project_and_Labs",
+      "homepage": "",
+      "updated_at": "2024-05-07T14:21:17Z",
+      "fork": false,
+      "featured": true
+    },
+    {
+      "name": "APSSDC_CS-PROJECT-Batch-2",
+      "displayName": "APSSDC CS Project Batch 2",
+      "description": "Comprehensive computer science project built during APSSDC training, focusing on Python-based application development and real-world problem solving.",
+      "tech": [
+        "Python",
+        "Flask",
+        "MySQL"
+      ],
+      "language": "Python",
+      "stars": 0,
+      "forks": 1,
+      "html_url": "https://github.com/AbhiramSakha/APSSDC_CS-PROJECT-Batch-2",
+      "homepage": "",
+      "updated_at": "2026-02-11T03:43:07Z",
+      "fork": false,
+      "featured": true
+    },
+    {
+      "name": "APSSDC_AIML-PROJECT-Batch-3",
+      "displayName": "APSSDC AI/ML Project Batch 3",
+      "description": "AI and Machine Learning project built during APSSDC training, implementing ML models for data analysis and predictions.",
+      "tech": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "Matplotlib"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/APSSDC_AIML-PROJECT-Batch-3",
+      "homepage": "",
+      "updated_at": "2024-10-05T10:04:32Z",
+      "fork": false,
+      "featured": true
+    },
+    {
+      "name": "ICT_Academy_Java",
+      "displayName": "ICT Academy Java",
+      "description": "Java programming coursework and projects from ICT Academy training, covering OOP concepts and application development.",
+      "tech": [
+        "Java",
+        "OOP",
+        "Data Structures"
+      ],
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/ICT_Academy_Java",
+      "homepage": "",
+      "updated_at": "2026-05-18T11:02:29Z",
+      "fork": false,
+      "featured": true
+    },
+    {
+      "name": "Colab-Submissions-",
+      "displayName": "Colab Submissions",
+      "description": "Collection of Google Colab notebooks for Project Nest, featuring data analysis, ML experiments, and interactive visualizations.",
+      "tech": [
+        "Python",
+        "Colab",
+        "NumPy",
+        "Pandas"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Colab-Submissions-",
+      "homepage": "",
+      "updated_at": "2024-10-05T11:25:44Z",
+      "fork": false,
+      "featured": true
+    },
+    {
+      "name": "FMML-Module-5-Project",
+      "displayName": "FMML Module 5 Project",
+      "description": "Advanced ML module project focusing on deep learning fundamentals, model optimization, and neural network architectures.",
+      "tech": [
+        "Python",
+        "Deep Learning",
+        "PyTorch"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/FMML-Module-5-Project",
+      "homepage": "",
+      "updated_at": "2026-03-17T16:22:39Z",
+      "fork": true,
+      "featured": true
+    },
+    {
+      "name": "personal_port",
+      "displayName": "personal port",
+      "description": "TypeScript project repository by AbhiramSakha.",
+      "tech": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/personal_port",
+      "homepage": "https://personal-port-lovat-nine.vercel.app",
+      "updated_at": "2026-06-05T11:16:43Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "PowerBi_retail_sales",
+      "displayName": "PowerBi retail sales",
+      "description": "Python project repository by AbhiramSakha.",
+      "tech": [
+        "Python"
+      ],
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/PowerBi_retail_sales",
+      "homepage": "",
+      "updated_at": "2026-12-06T11:27:05Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Mvr",
+      "displayName": "Mvr",
+      "description": "CSS project repository by AbhiramSakha.",
+      "tech": [
+        "CSS"
+      ],
+      "language": "CSS",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Mvr",
+      "homepage": "",
+      "updated_at": "2026-12-05T12:12:13Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "GFG_problem_of_the_day",
+      "displayName": "GFG problem of the day",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
+      "homepage": "",
+      "updated_at": "2026-11-12T02:17:34Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Octacept",
+      "displayName": "Octacept",
+      "description": "TypeScript project repository by AbhiramSakha.",
+      "tech": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Octacept",
+      "homepage": "",
+      "updated_at": "2026-10-30T10:45:06Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "AbhiramSakha",
+      "displayName": "AbhiramSakha",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
+      "homepage": "",
+      "updated_at": "2026-10-23T12:53:04Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Unstop_100_days_Challenge",
+      "displayName": "Unstop 100 days Challenge",
+      "description": "Python project repository by AbhiramSakha.",
+      "tech": [
+        "Python"
+      ],
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Unstop_100_days_Challenge",
+      "homepage": "",
+      "updated_at": "2026-10-17T02:03:46Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Techsaksham_Train",
+      "displayName": "Techsaksham Train",
+      "description": "Jupyter Notebook project repository by AbhiramSakha.",
+      "tech": [
+        "Jupyter Notebook"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Techsaksham_Train",
+      "homepage": "",
+      "updated_at": "2026-09-29T09:29:53Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Super_Store_data",
+      "displayName": "Super Store data",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Super_Store_data",
+      "homepage": "",
+      "updated_at": "2026-05-15T10:32:02Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "chemistry-frontend",
+      "displayName": "chemistry frontend",
+      "description": "JavaScript project repository by AbhiramSakha.",
+      "tech": [
+        "JavaScript"
+      ],
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/chemistry-frontend",
+      "homepage": "",
+      "updated_at": "2026-05-07T19:19:13Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Clasroom_Chemistry_bot",
+      "displayName": "Clasroom Chemistry bot",
+      "description": "JavaScript project repository by AbhiramSakha.",
+      "tech": [
+        "JavaScript"
+      ],
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Clasroom_Chemistry_bot",
+      "homepage": "",
+      "updated_at": "2026-05-03T02:36:36Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Smart-Task",
+      "displayName": "Smart Task",
+      "description": "HTML project repository by AbhiramSakha.",
+      "tech": [
+        "HTML"
+      ],
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Smart-Task",
+      "homepage": "",
+      "updated_at": "2026-05-02T09:07:31Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Sample_Jarvis_Preparetion",
+      "displayName": "Sample Jarvis Preparetion",
+      "description": "Python project repository by AbhiramSakha.",
+      "tech": [
+        "Python"
+      ],
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Sample_Jarvis_Preparetion",
+      "homepage": "",
+      "updated_at": "2026-11-24T11:49:24Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Contact_Management",
+      "displayName": "Contact Management",
+      "description": "HTML project repository by AbhiramSakha.",
+      "tech": [
+        "HTML"
+      ],
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Contact_Management",
+      "homepage": "",
+      "updated_at": "2026-09-29T09:31:09Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Hospital_Management",
+      "displayName": "Hospital Management",
+      "description": "TypeScript project repository by AbhiramSakha.",
+      "tech": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Hospital_Management",
+      "homepage": "https://hospital-management-beta-drab.vercel.app",
+      "updated_at": "2026-08-19T06:40:02Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "ai-generator",
+      "displayName": "ai generator",
+      "description": "CSS project repository by AbhiramSakha.",
+      "tech": [
+        "CSS"
+      ],
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/ai-generator",
+      "homepage": "https://ai-generator-bay.vercel.app",
+      "updated_at": "2026-08-06T13:14:58Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "order-intersect-optimization",
+      "displayName": "order intersect optimization",
+      "description": "TypeScript project repository by AbhiramSakha.",
+      "tech": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/order-intersect-optimization",
+      "homepage": "",
+      "updated_at": "2026-07-11T03:46:42Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "portfolio",
+      "displayName": "portfolio",
+      "description": "CSS project repository by AbhiramSakha.",
+      "tech": [
+        "CSS"
+      ],
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/portfolio",
+      "homepage": "",
+      "updated_at": "2026-05-25T12:12:59Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "ML-Labs-R20",
+      "displayName": "ML Labs R20",
+      "description": "Jupyter Notebook project repository by AbhiramSakha.",
+      "tech": [
+        "Jupyter Notebook"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/ML-Labs-R20",
+      "homepage": "",
+      "updated_at": "2026-05-16T12:06:19Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Edunet-Project",
+      "displayName": "Edunet Project",
+      "description": "Jupyter Notebook project repository by AbhiramSakha.",
+      "tech": [
+        "Jupyter Notebook"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Edunet-Project",
+      "homepage": "",
+      "updated_at": "2026-05-16T11:27:42Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Patient_monitoring",
+      "displayName": "Patient monitoring",
+      "description": "Python project repository by AbhiramSakha.",
+      "tech": [
+        "Python"
+      ],
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Patient_monitoring",
+      "homepage": "",
+      "updated_at": "2026-05-15T10:33:54Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Project_by_Vaultfcodes",
+      "displayName": "Project by Vaultfcodes",
+      "description": "HTML project repository by AbhiramSakha.",
+      "tech": [
+        "HTML"
+      ],
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Project_by_Vaultfcodes",
+      "homepage": "",
+      "updated_at": "2026-05-11T05:50:38Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "3d_Car_using_vibecode",
+      "displayName": "3d Car using vibecode",
+      "description": "JavaScript project repository by AbhiramSakha.",
+      "tech": [
+        "JavaScript"
+      ],
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/3d_Car_using_vibecode",
+      "homepage": "",
+      "updated_at": "2026-05-10T12:31:56Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "java_prac_aurus",
+      "displayName": "java prac aurus",
+      "description": "Java project repository by AbhiramSakha.",
+      "tech": [
+        "Java"
+      ],
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/java_prac_aurus",
+      "homepage": "",
+      "updated_at": "2026-05-06T03:05:42Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "APSSDC_CS-PROJECT",
+      "displayName": "APSSDC CS PROJECT",
+      "description": "Python project repository by AbhiramSakha.",
+      "tech": [
+        "Python"
+      ],
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/APSSDC_CS-PROJECT",
+      "homepage": "",
+      "updated_at": "2026-05-04T04:13:32Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Sql_connector",
+      "displayName": "Sql connector",
+      "description": "Java project repository by AbhiramSakha.",
+      "tech": [
+        "Java"
+      ],
+      "language": "Java",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Sql_connector",
+      "homepage": "",
+      "updated_at": "2026-04-28T07:44:29Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "practise_python",
+      "displayName": "practise python",
+      "description": "Python project repository by AbhiramSakha.",
+      "tech": [
+        "Python"
+      ],
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/practise_python",
+      "homepage": "",
+      "updated_at": "2026-04-28T07:44:01Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "vibecode_hackerearth",
+      "displayName": "vibecode hackerearth",
+      "description": "HTML project repository by AbhiramSakha.",
+      "tech": [
+        "HTML"
+      ],
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/vibecode_hackerearth",
+      "homepage": "",
+      "updated_at": "2026-04-27T13:35:08Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Ai_practice",
+      "displayName": "Ai practice",
+      "description": "CSS project repository by AbhiramSakha.",
+      "tech": [
+        "CSS"
+      ],
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Ai_practice",
+      "homepage": "",
+      "updated_at": "2026-04-23T16:20:51Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Air-Quality-checker",
+      "displayName": "Air Quality checker",
+      "description": "HTML project repository by AbhiramSakha.",
+      "tech": [
+        "HTML"
+      ],
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Air-Quality-checker",
+      "homepage": "",
+      "updated_at": "2026-03-16T16:37:31Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Salary_Prediction",
+      "displayName": "Salary Prediction",
+      "description": "Jupyter Notebook project repository by AbhiramSakha.",
+      "tech": [
+        "Jupyter Notebook"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Salary_Prediction",
+      "homepage": "",
+      "updated_at": "2026-01-31T06:52:02Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "Learning-Courses",
+      "displayName": "Learning Courses",
+      "description": "CSS project repository by AbhiramSakha.",
+      "tech": [
+        "CSS"
+      ],
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Learning-Courses",
+      "homepage": "",
+      "updated_at": "2025-07-08T09:41:18Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "House_Price_Prediction",
+      "displayName": "House Price Prediction",
+      "description": "HTML project repository by AbhiramSakha.",
+      "tech": [
+        "HTML"
+      ],
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/House_Price_Prediction",
+      "homepage": "",
+      "updated_at": "2025-05-26T12:33:22Z",
+      "fork": false,
+      "featured": false
+    },
+    {
+      "name": "skillsbuild",
+      "displayName": "skillsbuild",
+      "description": "Jupyter Notebook project repository by AbhiramSakha.",
+      "tech": [
+        "Jupyter Notebook"
+      ],
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/skillsbuild",
+      "homepage": "",
+      "updated_at": "2026-07-16T05:12:41Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "first-contributions",
+      "displayName": "first contributions",
+      "description": "🚀✨ Help beginners to contribute to open source projects",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/first-contributions",
+      "homepage": "https://firstcontributions.github.io",
+      "updated_at": "2026-04-12T04:02:14Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "awesome-for-beginners",
+      "displayName": "awesome for beginners",
+      "description": "A list of awesome beginners-friendly projects.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/awesome-for-beginners",
+      "homepage": "",
+      "updated_at": "2026-04-04T08:48:11Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "Java",
+      "displayName": "Java",
+      "description": "All Algorithms implemented in Java",
+      "tech": [
+        "Java"
+      ],
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Java",
+      "homepage": "",
+      "updated_at": "2026-04-02T15:07:23Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "freeCodeCamp",
+      "displayName": "freeCodeCamp",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "tech": [
+        "TypeScript"
+      ],
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/freeCodeCamp",
+      "homepage": "https://contribute.freecodecamp.org",
+      "updated_at": "2026-03-31T08:42:51Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "open-source-practice",
+      "displayName": "open source practice",
+      "description": "Repo for you to raise a Pull Request for practice",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/open-source-practice",
+      "homepage": "",
+      "updated_at": "2026-03-29T13:50:08Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "steply",
+      "displayName": "steply",
+      "description": "Convert test scenarios into executable steps — Steply is an open-source framework with ready-to-use steps for building your executable test pack.",
+      "tech": [
+        "Java"
+      ],
+      "language": "Java",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/steply",
+      "homepage": "",
+      "updated_at": "2026-03-17T16:22:52Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "github-readme-stats",
+      "displayName": "github readme stats",
+      "description": ":zap: Dynamically generated stats for your github readmes",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/github-readme-stats",
+      "homepage": "https://github-readme-stats.vercel.app",
+      "updated_at": "2026-12-08T15:53:22Z",
+      "fork": true,
+      "featured": false
+    },
+    {
+      "name": "public-apis",
+      "displayName": "public apis",
+      "description": "A collective list of free APIs",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 0,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/public-apis",
+      "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
+      "updated_at": "2026-03-17T05:52:11Z",
+      "fork": true,
+      "featured": false
+    }
+  ]
+}

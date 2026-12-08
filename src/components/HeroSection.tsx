@@ -1,7 +1,11 @@
 import { motion } from "framer-motion";
 import { Github, Mail, ChevronDown, Code2, Braces } from "lucide-react";
+import { useProjectsData } from "@/hooks/useProjectsData";
 
 const HeroSection = () => {
+  const { data } = useProjectsData();
+  const repoCount = data ? `${data.profile.public_repos}` : "48";
+  const contribCount = data ? `${data.profile.contributions.toLocaleString()}+` : "1,660+";
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background effects */}
@@ -75,8 +79,8 @@ const HeroSection = () => {
           className="flex items-center justify-center gap-8 sm:gap-12 mb-10"
         >
           {[
-            { value: "21+", label: "Repositories" },
-            { value: "507+", label: "Contributions" },
+            { value: repoCount, label: "Repositories" },
+            { value: contribCount, label: "Contributions" },
             { value: "2+", label: "Years Coding" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">

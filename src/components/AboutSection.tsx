@@ -1,21 +1,24 @@
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Cpu, Globe, Lightbulb, Heart } from "lucide-react";
+import { useProjectsData } from "@/hooks/useProjectsData";
 
 const profileImage =
   "/profile.png"; // <-- ADD YOUR IMAGE URL HERE
 
-const highlights = [
-  { icon: Cpu, title: "AI & ML", desc: "Building intelligent systems with Python, TensorFlow, and scikit-learn" },
-  { icon: Globe, title: "Full Stack", desc: "End-to-end development with React, Flask, FastAPI, and Node.js" },
-  { icon: Lightbulb, title: "Problem Solver", desc: "Converting complex backend logic into clean, real-world applications" },
-  { icon: Heart, title: "Open Source", desc: "Active contributor with 507+ contributions and 21+ public repositories" },
-];
-
 const AboutSection = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
+  const { data } = useProjectsData();
+  const repoCount = data ? `${data.profile.public_repos}` : "48";
+  const contribCount = data ? `${data.profile.contributions.toLocaleString()}+` : "1,660+";
+
+  const highlights = [
+    { icon: Cpu, title: "AI & ML", desc: "Building intelligent systems with Python, TensorFlow, and scikit-learn" },
+    { icon: Globe, title: "Full Stack", desc: "End-to-end development with React, Flask, FastAPI, and Node.js" },
+    { icon: Lightbulb, title: "Problem Solver", desc: "Converting complex backend logic into clean, real-world applications" },
+    { icon: Heart, title: "Open Source", desc: `Active contributor with ${contribCount} contributions and ${repoCount} public repositories` },
+  ];
 
   return (
     <section id="about" className="relative" ref={ref}>
@@ -92,8 +95,8 @@ const AboutSection = () => {
             <div><span className="text-muted-foreground">role:</span> <span className="text-green-400">"Full Stack Developer & AI Engineer"</span>,</div>
             <div><span className="text-muted-foreground">location:</span> <span className="text-green-400">"India"</span>,</div>
             <div><span className="text-muted-foreground">experience:</span> <span className="text-yellow-400">2</span><span className="text-muted-foreground">+</span> <span className="text-green-400">"years"</span>,</div>
-            <div><span className="text-muted-foreground">repos:</span> <span className="text-yellow-400">21+</span>,</div>
-            <div><span className="text-muted-foreground">contributions:</span> <span className="text-yellow-400">507+</span>,</div>
+            <div><span className="text-muted-foreground">repos:</span> <span className="text-yellow-400">{repoCount}</span>,</div>
+            <div><span className="text-muted-foreground">contributions:</span> <span className="text-yellow-400">{contribCount}</span>,</div>
             <div><span className="text-muted-foreground">passions:</span> [<span className="text-green-400">"AI/ML"</span>, <span className="text-green-400">"APIs"</span>, <span className="text-green-400">"Open Source"</span>],</div>
             <div><span className="text-muted-foreground">status:</span> <span className="text-green-400">"Open to Opportunities"</span></div>
           </div>

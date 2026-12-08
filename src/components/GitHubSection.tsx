@@ -1,52 +1,105 @@
 import { motion, useInView } from "framer-motion";
-import { useRef, useEffect, useState } from "react";
-import { Activity, GitCommit, Star, BookOpen, Users, Code } from "lucide-react";
-const timestamp = Date.now();
-const languages = [
-  { name: "Python", pct: 40, color: "bg-blue-500" },
-  { name: "Jupyter Notebook", pct: 35, color: "bg-orange-500" },
-  { name: "Java", pct: 15, color: "bg-red-500" },
-  { name: "JavaScript", pct: 7, color: "bg-yellow-400" },
-  { name: "Other", pct: 3, color: "bg-gray-400" },
+import { useRef, useState } from "react";
+import {
+  Activity,
+  GitCommit,
+  Star,
+  BookOpen,
+  Users,
+  Code,
+  AlertCircle,
+  RefreshCw,
+  ExternalLink,
+} from "lucide-react";
+import { useProjectsData } from "@/hooks/useProjectsData";
+
+const DEFAULT_LANGUAGES = [
+  { name: "Jupyter Notebook", pct: 18, color: "bg-orange-500" },
+  { name: "Python", pct: 18, color: "bg-blue-500" },
+  { name: "HTML", pct: 16, color: "bg-emerald-400" },
+  { name: "CSS", pct: 13, color: "bg-purple-400" },
+  { name: "Other", pct: 35, color: "bg-gray-400" },
 ];
 
 const GITHUB_USERNAME = "AbhiramSakha";
 
+interface ExternalStatImageProps {
+  src: string;
+  alt: string;
+  fallbackLabel: string;
+  className?: string;
+}
+
+const ExternalStatImage = ({
+  src,
+  alt,
+  fallbackLabel,
+  className = "w-full rounded-lg",
+}: ExternalStatImageProps) => {
+  const [failed, setFailed] = useState(false);
+
+  if (failed) {
+    return (
+      <div className="rounded-lg border border-border/60 bg-secondary/40 p-4 text-center text-xs text-muted-foreground">
+        <p className="mb-2">{fallbackLabel} is currently unavailable.</p>
+        <a
+          href={`https://github.com/${GITHUB_USERNAME}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1 text-primary hover:underline"
+        >
+          View on GitHub <ExternalLink className="w-3 h-3" />
+        </a>
+      </div>
+    );
+  }
+
+  return (
+    <img
+      src={src}
+      alt={alt}
+      className={className}
+      loading="lazy"
+      onError={() => setFailed(true)}
+    />
+  );
+};
+
 const GitHubSection = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
-  const [stats, setStats] = useState([
-    { icon: BookOpen, label: "Public Repos", value: "—" },
-    { icon: GitCommit, label: "Contributions", value: "—" },
-    { icon: Users, label: "Followers", value: "—" },
-    { icon: Star, label: "Stars Earned", value: "—" },
-  ]);
+  const { data, isLoading, isError, refetch } = useProjectsData();
 
-  useEffect(() => {
-    const fetchGitHubData = async () => {
-      try {
-        const userRes = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}`);
-        const user = await userRes.json();
+  const totalStars =
+    data?.repositories?.reduce((sum, repo) => sum + (repo.stars || 0), 0) ??
+    data?.profile?.total_stars ??
+    0;
 
-        const reposRes = await fetch(`https://api.github.com/users/${GITHUB_USERNAME}/repos?per_page=100`);
-        const repos = await reposRes.json();
+  const stats = [
+    {
+      icon: BookOpen,
+      label: "Public Repos",
+      value: data ? String(data.profile.public_repos) : "—",
+    },
+    {
+      icon: GitCommit,
+      label: "Contributions",
+      value: data ? `${data.profile.contributions.toLocaleString()}+` : "—",
+    },
+    {
+      icon: Users,
+      label: "Followers",
+      value: data ? String(data.profile.followers) : "—",
+    },
+    {
+      icon: Star,
+      label: "Stars Earned",
+      value: data ? String(totalStars) : "—",
+    },
+  ];
 
-        const totalStars = Array.isArray(repos)
-          ? repos.reduce((sum: number, r: any) => sum + (r.stargazers_count || 0), 0)
-          : 0;
-
-        setStats([
-          { icon: BookOpen, label: "Public Repos", value: String(user.public_repos ?? "—") },
-          { icon: GitCommit, label: "Contributions", value: "507+" },
-          { icon: Users, label: "Followers", value: "1+" },
-          { icon: Star, label: "Stars Earned", value: "3+" },
-        ]);
-      } catch {
-        // keep defaults on error
-      }
-    };
-    fetchGitHubData();
-  }, []);
+  const languages =
+    data?.languages && data.languages.length > 0 ? data.languages : DEFAULT_LANGUAGES;
 
   return (
     <section id="github" className="relative" ref={ref}>
@@ -60,8 +113,30 @@ const GitHubSection = () => {
           <h2 className="section-title">
             GitHub <span className="gradient-text">Activity</span>
           </h2>
-          <p className="section-subtitle">My open-source contributions and coding activity overview.</p>
+          <p className="section-subtitle">
+            My open-source contributions and coding activity overview.
+          </p>
         </motion.div>
+
+        {isError && (
+          <div
+            role="alert"
+            className="glass-card rounded-xl p-4 mb-6 flex flex-wrap items-center justify-between gap-3 border border-destructive/30"
+          >
+            <div className="flex items-center gap-2 text-sm text-muted-foreground">
+              <AlertCircle className="w-4 h-4 text-destructive shrink-0" />
+              <span>Could not load local GitHub statistics.</span>
+            </div>
+            <button
+              type="button"
+              onClick={() => refetch()}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border text-xs font-medium text-foreground hover:bg-secondary transition-colors"
+            >
+              <RefreshCw className="w-3.5 h-3.5" />
+              Retry
+            </button>
+          </div>
+        )}
 
         {/* Stats grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
@@ -74,7 +149,11 @@ const GitHubSection = () => {
               className="glass-card rounded-xl p-6 text-center"
             >
               <stat.icon className="w-6 h-6 text-primary mx-auto mb-2" />
-              <div className="text-2xl font-bold text-foreground">{stat.value}</div>
+              {isLoading ? (
+                <div className="h-8 w-14 mx-auto mb-1 rounded bg-secondary animate-pulse" />
+              ) : (
+                <div className="text-2xl font-bold text-foreground">{stat.value}</div>
+              )}
               <div className="text-xs text-muted-foreground font-mono">{stat.label}</div>
             </motion.div>
           ))}
@@ -92,11 +171,10 @@ const GitHubSection = () => {
               <Activity className="w-4 h-4 text-primary" />
               Contribution Graph
             </h3>
-            <img
+            <ExternalStatImage
               src={`https://github-readme-activity-graph.vercel.app/graph?username=${GITHUB_USERNAME}&theme=tokyo-night&hide_border=true&area=true&bg_color=transparent`}
               alt="GitHub contribution graph"
-              className="w-full rounded-lg"
-              loading="lazy"
+              fallbackLabel="GitHub contribution graph"
             />
           </motion.div>
 
@@ -138,24 +216,22 @@ const GitHubSection = () => {
             </div>
 
             {/* GitHub Stats Card */}
-          <div className="mt-6">
-            <img
-              src={"https://github-readme-stats-eight-theta.vercel.app/api?username=AbhiramSakha&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&title_color=34d399&text_color=94a3b8&icon_color=34d399"}
-              alt="GitHub Stats Card"
-              className="w-full rounded-lg"
-              loading="lazy"
-          />
-      </div>
-            
-          {/* GitHub Streak Stats */}
-        <div className="mt-4">
-          <img
-            src={"https://streak-stats.demolab.com/?user=AbhiramSakha&theme=dark&hide_border=true&background=0D1117&ring=34d399&fire=34d399&currStreakLabel=34d399&sideNums=34d399&currStreakNum=34d399&dates=9ca3af&cache_seconds=1800&t=${Date.now()}"}
-            alt="GitHub Streak Stats"
-            className="w-full rounded-lg"
-            loading="lazy"
-          />
-    </div>
+            <div className="mt-6">
+              <ExternalStatImage
+                src={`https://github-readme-stats-eight-theta.vercel.app/api?username=${GITHUB_USERNAME}&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&title_color=34d399&text_color=94a3b8&icon_color=34d399`}
+                alt="GitHub Stats Card"
+                fallbackLabel="GitHub stats card"
+              />
+            </div>
+
+            {/* GitHub Streak Stats */}
+            <div className="mt-4">
+              <ExternalStatImage
+                src={`https://streak-stats.demolab.com/?user=${GITHUB_USERNAME}&theme=dark&hide_border=true&background=0D1117&ring=34d399&fire=34d399&currStreakLabel=34d399&sideNums=34d399&currStreakNum=34d399&dates=9ca3af&cache_seconds=1800`}
+                alt="GitHub Streak Stats"
+                fallbackLabel="GitHub streak stats"
+              />
+            </div>
           </motion.div>
         </div>
       </div>
@@ -164,4 +240,3 @@ const GitHubSection = () => {
 };
 
 export default GitHubSection;
-
