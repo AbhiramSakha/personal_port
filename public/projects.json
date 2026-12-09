@@ -1,13 +1,13 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-09T02:51:35.266Z",
+  "updatedAt": "2026-12-09T19:58:23.065Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
     "public_repos": 49,
     "followers": 5,
     "following": 0,
-    "contributions": 1664,
+    "contributions": 1665,
     "html_url": "https://github.com/AbhiramSakha",
     "total_stars": 21
   },
@@ -116,6 +116,42 @@
   ],
   "repositories": [
     {
+      "name": "AbhiramSakha",
+      "displayName": "AbhiramSakha",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
+      "homepage": "",
+      "updated_at": "2026-12-09T10:47:13Z",
+      "fork": false,
+      "featured": false,
+      "present": false
+    },
+    {
+      "name": "personal_port",
+      "displayName": "Personal Portfolio",
+      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
+      "tech": [
+        "TypeScript",
+        "React",
+        "TailwindCSS"
+      ],
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/personal_port",
+      "homepage": "https://personal-port-lovat-nine.vercel.app",
+      "updated_at": "2026-12-09T02:59:30Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
       "name": "CareerLens-Ai-Powered_career_Intelligence",
       "displayName": "CareerLens Ai Powered career Intelligence",
       "description": "TypeScript project repository by AbhiramSakha.",
@@ -145,42 +181,6 @@
       "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
       "homepage": "",
       "updated_at": "2026-12-09T01:50:19Z",
-      "fork": false,
-      "featured": false,
-      "present": true
-    },
-    {
-      "name": "AbhiramSakha",
-      "displayName": "AbhiramSakha",
-      "description": "Public GitHub repository by AbhiramSakha.",
-      "tech": [
-        "GitHub"
-      ],
-      "language": "Other",
-      "stars": 1,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
-      "homepage": "",
-      "updated_at": "2026-12-08T23:23:54Z",
-      "fork": false,
-      "featured": false,
-      "present": false
-    },
-    {
-      "name": "personal_port",
-      "displayName": "Personal Portfolio",
-      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
-      "tech": [
-        "TypeScript",
-        "React",
-        "TailwindCSS"
-      ],
-      "language": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/personal_port",
-      "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-08T16:28:15Z",
       "fork": false,
       "featured": false,
       "present": true
