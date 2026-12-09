@@ -10,8 +10,10 @@ import {
   AlertCircle,
   RefreshCw,
   ExternalLink,
+  Flame,
 } from "lucide-react";
 import { useProjectsData } from "@/hooks/useProjectsData";
+import GithubStreak from "@/components/GithubStreak";
 
 const DEFAULT_LANGUAGES = [
   { name: "Jupyter Notebook", pct: 18, color: "bg-orange-500" },
@@ -108,14 +110,23 @@ const GitHubSection = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
+          className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-12"
         >
-          <span className="code-tag mb-4 inline-block">{"// github"}</span>
-          <h2 className="section-title">
-            GitHub <span className="gradient-text">Activity</span>
-          </h2>
-          <p className="section-subtitle">
-            My open-source contributions and coding activity overview.
-          </p>
+          <div>
+            <span className="code-tag mb-4 inline-block">{"// github"}</span>
+            <h2 className="section-title">
+              GitHub <span className="gradient-text">Activity</span>
+            </h2>
+            <p className="section-subtitle mb-0">
+              My open-source contributions, current coding streak, and active repositories.
+            </p>
+          </div>
+          {data?.streak && data.streak.current > 0 && (
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-mono self-start sm:self-auto">
+              <Flame className="w-4 h-4" />
+              <span>{data.streak.current}-day active streak</span>
+            </div>
+          )}
         </motion.div>
 
         {isError && (
@@ -224,13 +235,9 @@ const GitHubSection = () => {
               />
             </div>
 
-            {/* GitHub Streak Stats */}
-            <div className="mt-4">
-              <ExternalStatImage
-                src={`https://streak-stats.demolab.com/?user=${GITHUB_USERNAME}&theme=dark&hide_border=true&background=0D1117&ring=34d399&fire=34d399&currStreakLabel=34d399&sideNums=34d399&currStreakNum=34d399&dates=9ca3af&cache_seconds=1800`}
-                alt="GitHub Streak Stats"
-                fallbackLabel="GitHub streak stats"
-              />
+            {/* Native Current GitHub Streak Card */}
+            <div className="mt-6">
+              <GithubStreak />
             </div>
           </motion.div>
         </div>

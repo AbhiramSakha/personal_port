@@ -7,10 +7,10 @@ import {
   GitFork,
   AlertCircle,
   RefreshCw,
-  ChevronDown,
-  ChevronUp,
 } from "lucide-react";
 import { useProjectsData } from "@/hooks/useProjectsData";
+
+type ProjectFilter = "present" | "featured" | "all";
 
 const langColor: Record<string, string> = {
   Python: "bg-blue-400",
@@ -23,18 +23,40 @@ const langColor: Record<string, string> = {
   Other: "bg-gray-400",
 };
 
+function formatUpdatedDate(dateStr?: string): string | null {
+  if (!dateStr) return null;
+  const parsed = new Date(dateStr);
+  if (Number.isNaN(parsed.getTime())) return null;
+  return parsed.toLocaleDateString("en-US", {
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
 const ProjectsSection = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
-  const [showAll, setShowAll] = useState(false);
+  const [filter, setFilter] = useState<ProjectFilter>("present");
   const { data, isLoading, isError, error, refetch } = useProjectsData();
 
   const allRepositories = data?.repositories ?? [];
+  const presentRepositories = allRepositories.filter((repo) => repo.present);
   const featuredRepositories = allRepositories.filter((repo) => repo.featured);
-  const baseRepositories =
-    featuredRepositories.length > 0 ? featuredRepositories : allRepositories.slice(0, 6);
-  const displayedProjects = showAll ? allRepositories : baseRepositories;
-  const hasMoreProjects = allRepositories.length > baseRepositories.length;
+
+  const presentList =
+    presentRepositories.length > 0
+      ? presentRepositories
+      : allRepositories.filter((repo) => !repo.fork).slice(0, 6);
+
+  const displayedProjects =
+    filter === "all"
+      ? allRepositories
+      : filter === "featured"
+      ? featuredRepositories.length > 0
+        ? featuredRepositories
+        : presentList
+      : presentList;
 
   return (
     <section id="projects" className="relative" ref={ref}>
@@ -43,14 +65,57 @@ const ProjectsSection = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
+          className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10"
         >
-          <span className="code-tag mb-4 inline-block">{"// projects"}</span>
-          <h2 className="section-title">
-            Featured <span className="gradient-text">Projects</span>
-          </h2>
-          <p className="section-subtitle">
-            A selection of repositories from my GitHub, showcasing AI/ML and full-stack work.
-          </p>
+          <div>
+            <span className="code-tag mb-4 inline-block">{"// projects"}</span>
+            <h2 className="section-title">
+              Present & Featured <span className="gradient-text">Projects</span>
+            </h2>
+            <p className="section-subtitle mb-0">
+              Latest active repositories and featured AI/ML and full-stack work from my GitHub.
+            </p>
+          </div>
+
+          {!isLoading && !isError && allRepositories.length > 0 && (
+            <div className="inline-flex items-center gap-1 p-1 rounded-lg border border-border bg-secondary/40 self-start md:self-auto">
+              <button
+                type="button"
+                onClick={() => setFilter("present")}
+                className={`px-3 py-1.5 rounded-md text-xs font-mono transition-colors ${
+                  filter === "present"
+                    ? "bg-primary text-primary-foreground font-semibold"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                Present ({presentList.length})
+              </button>
+              {featuredRepositories.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setFilter("featured")}
+                  className={`px-3 py-1.5 rounded-md text-xs font-mono transition-colors ${
+                    filter === "featured"
+                      ? "bg-primary text-primary-foreground font-semibold"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  Featured ({featuredRepositories.length})
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => setFilter("all")}
+                className={`px-3 py-1.5 rounded-md text-xs font-mono transition-colors ${
+                  filter === "all"
+                    ? "bg-primary text-primary-foreground font-semibold"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                All ({allRepositories.length})
+              </button>
+            </div>
+          )}
         </motion.div>
 
         {isLoading ? (
@@ -109,68 +174,91 @@ const ProjectsSection = () => {
           </div>
         ) : (
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {displayedProjects.map((project, i) => (
-              <motion.div
-                key={project.name}
-                initial={{ opacity: 0, y: 30 }}
-                animate={inView ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.5, delay: Math.min(i, 8) * 0.08 }}
-                className="glass-card rounded-xl p-6 hover:border-primary/30 transition-all duration-300 group flex flex-col"
-              >
-                <div className="flex items-start justify-between mb-3">
-                  <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors text-lg leading-tight">
-                    <a
-                      href={project.html_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline underline-offset-4"
-                    >
-                      {project.displayName || project.name}
-                    </a>
-                  </h3>
-                  <a
-                    href={project.html_url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-muted-foreground hover:text-primary transition-colors shrink-0 ml-2"
-                    aria-label={`View ${project.displayName || project.name} on GitHub`}
-                  >
-                    <Github className="w-5 h-5" />
-                  </a>
-                </div>
-
-                <p className="text-sm text-muted-foreground mb-4 flex-1 leading-relaxed">
-                  {project.description || "Public repository on GitHub."}
-                </p>
-
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {(project.tech || []).map((t) => (
-                    <span key={t} className="code-tag text-xs">
-                      {t}
-                    </span>
-                  ))}
-                </div>
-
-                <div className="flex items-center justify-between text-xs text-muted-foreground">
-                  <div className="flex items-center gap-1">
-                    <span
-                      className={`w-2.5 h-2.5 rounded-full ${
-                        langColor[project.language] || "bg-gray-400"
-                      }`}
-                    />
-                    <span>{project.language || "Other"}</span>
+            {displayedProjects.map((project, i) => {
+              const updatedLabel = formatUpdatedDate(project.updated_at);
+              return (
+                <motion.div
+                  key={project.name}
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={inView ? { opacity: 1, y: 0 } : {}}
+                  transition={{ duration: 0.5, delay: Math.min(i, 8) * 0.08 }}
+                  className="glass-card rounded-xl p-6 hover:border-primary/30 transition-all duration-300 group flex flex-col"
+                >
+                  <div className="flex items-start justify-between mb-3">
+                    <h3 className="font-semibold text-foreground group-hover:text-primary transition-colors text-lg leading-tight">
+                      <a
+                        href={project.html_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:underline underline-offset-4"
+                      >
+                        {project.displayName || project.name}
+                      </a>
+                    </h3>
+                    <div className="flex items-center gap-2 shrink-0 ml-2">
+                      {project.homepage && (
+                        <a
+                          href={project.homepage}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-muted-foreground hover:text-primary transition-colors"
+                          aria-label={`Open live demo for ${project.displayName || project.name}`}
+                        >
+                          <ExternalLink className="w-4 h-4" />
+                        </a>
+                      )}
+                      <a
+                        href={project.html_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-muted-foreground hover:text-primary transition-colors"
+                        aria-label={`View ${project.displayName || project.name} on GitHub`}
+                      >
+                        <Github className="w-5 h-5" />
+                      </a>
+                    </div>
                   </div>
-                  <div className="flex items-center gap-3">
-                    <span className="flex items-center gap-1" aria-label="Stars">
-                      <Star className="w-3.5 h-3.5" /> {project.stars}
-                    </span>
-                    <span className="flex items-center gap-1" aria-label="Forks">
-                      <GitFork className="w-3.5 h-3.5" /> {project.forks}
-                    </span>
+
+                  <p className="text-sm text-muted-foreground mb-4 flex-1 leading-relaxed">
+                    {project.description || "Public repository on GitHub."}
+                  </p>
+
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {(project.tech || []).map((t) => (
+                      <span key={t} className="code-tag text-xs">
+                        {t}
+                      </span>
+                    ))}
                   </div>
-                </div>
-              </motion.div>
-            ))}
+
+                  <div className="flex items-center justify-between text-xs text-muted-foreground">
+                    <div className="flex items-center gap-2">
+                      <span className="flex items-center gap-1">
+                        <span
+                          className={`w-2.5 h-2.5 rounded-full ${
+                            langColor[project.language] || "bg-gray-400"
+                          }`}
+                        />
+                        <span>{project.language || "Other"}</span>
+                      </span>
+                      {updatedLabel && (
+                        <span className="text-muted-foreground/70 font-mono">
+                          · {updatedLabel}
+                        </span>
+                      )}
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <span className="flex items-center gap-1" aria-label="Stars">
+                        <Star className="w-3.5 h-3.5" /> {project.stars}
+                      </span>
+                      <span className="flex items-center gap-1" aria-label="Forks">
+                        <GitFork className="w-3.5 h-3.5" /> {project.forks}
+                      </span>
+                    </div>
+                  </div>
+                </motion.div>
+              );
+            })}
           </div>
         )}
 
@@ -180,27 +268,12 @@ const ProjectsSection = () => {
           transition={{ delay: 0.8 }}
           className="flex flex-wrap items-center justify-center gap-4 mt-10"
         >
-          {!isLoading && !isError && hasMoreProjects && (
-            <button
-              type="button"
-              onClick={() => setShowAll((prev) => !prev)}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-border text-sm font-medium text-foreground hover:bg-secondary transition-colors"
-            >
-              {showAll ? (
-                <>
-                  Show Featured Only
-                  <ChevronUp className="w-4 h-4" />
-                </>
-              ) : (
-                <>
-                  Show All Repositories ({allRepositories.length})
-                  <ChevronDown className="w-4 h-4" />
-                </>
-              )}
-            </button>
-          )}
           <a
-            href={data?.profile?.html_url || "https://github.com/AbhiramSakha?tab=repositories"}
+            href={
+              data?.profile?.html_url
+                ? `${data.profile.html_url}?tab=repositories`
+                : "https://github.com/AbhiramSakha?tab=repositories"
+            }
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-border text-sm font-medium text-foreground hover:bg-secondary transition-colors"

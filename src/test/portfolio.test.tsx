@@ -20,16 +20,28 @@ if (!("IntersectionObserver" in window)) {
 
 const mockProjectsPayload: ProjectsData = {
   username: "AbhiramSakha",
-  updatedAt: "2026-12-08T16:18:19.572Z",
+  updatedAt: "2026-12-09T02:51:35.266Z",
   profile: {
     name: "AbhiramSakha",
     bio: "Fresher | Data Analytics & AI | Python, SQL, Flask",
-    public_repos: 48,
+    public_repos: 49,
     followers: 5,
     following: 0,
-    contributions: 1660,
+    contributions: 1664,
     total_stars: 21,
     html_url: "https://github.com/AbhiramSakha",
+  },
+  streak: {
+    current: 303,
+    longest: 303,
+    startDate: "2026-02-10",
+    lastActiveDate: "2026-12-09",
+    activeToday: true,
+    recentDays: [
+      { date: "2026-12-07", level: 2 },
+      { date: "2026-12-08", level: 1 },
+      { date: "2026-12-09", level: 1 },
+    ],
   },
   languages: [
     { name: "Python", pct: 40, count: 7, color: "bg-blue-500" },
@@ -38,28 +50,33 @@ const mockProjectsPayload: ProjectsData = {
   ],
   repositories: [
     {
+      name: "CareerLens-Ai-Powered_career_Intelligence",
+      displayName: "CareerLens Ai Powered career Intelligence",
+      description: "AI-powered career intelligence platform.",
+      tech: ["TypeScript"],
+      language: "TypeScript",
+      stars: 2,
+      forks: 1,
+      html_url: "https://github.com/AbhiramSakha/CareerLens-Ai-Powered_career_Intelligence",
+      homepage: "https://careerlens-self.vercel.app",
+      updated_at: "2026-12-09T02:24:41Z",
+      fork: false,
+      featured: false,
+      present: true,
+    },
+    {
       name: "FMML_Project_and_Labs",
       displayName: "FMML Project & Labs",
       description: "Machine Learning project and lab submissions.",
       tech: ["Python", "Jupyter"],
       language: "Jupyter Notebook",
-      stars: 2,
-      forks: 1,
+      stars: 0,
+      forks: 0,
       html_url: "https://github.com/AbhiramSakha/FMML_Project_and_Labs",
+      updated_at: "2024-05-07T14:21:17Z",
       fork: false,
       featured: true,
-    },
-    {
-      name: "chemistry-frontend",
-      displayName: "chemistry frontend",
-      description: "JavaScript project repository by AbhiramSakha.",
-      tech: ["JavaScript"],
-      language: "JavaScript",
-      stars: 1,
-      forks: 0,
-      html_url: "https://github.com/AbhiramSakha/chemistry-frontend",
-      fork: false,
-      featured: false,
+      present: false,
     },
   ],
 };
@@ -77,7 +94,7 @@ function renderWithQuery(ui: React.ReactElement) {
   );
 }
 
-describe("Portfolio local projects.json integration", () => {
+describe("Portfolio present repos & current streak integration", () => {
   beforeEach(() => {
     vi.restoreAllMocks();
   });
@@ -86,7 +103,7 @@ describe("Portfolio local projects.json integration", () => {
     vi.unstubAllGlobals();
   });
 
-  it("shows loading skeletons then renders repository details and links from /projects.json", async () => {
+  it("shows loading skeletons then renders present repos, links, and view filters from /projects.json", async () => {
     const fetchMock = vi.fn().mockResolvedValue({
       ok: true,
       json: async () => mockProjectsPayload,
@@ -98,27 +115,40 @@ describe("Portfolio local projects.json integration", () => {
     expect(screen.getByLabelText("Loading projects")).toBeInTheDocument();
 
     await waitFor(() => {
-      expect(screen.getByText("FMML Project & Labs")).toBeInTheDocument();
+      expect(
+        screen.getByText("CareerLens Ai Powered career Intelligence")
+      ).toBeInTheDocument();
     });
 
     expect(
-      screen.getByText("Machine Learning project and lab submissions.")
+      screen.getByText("AI-powered career intelligence platform.")
     ).toBeInTheDocument();
-    expect(screen.getByText("Jupyter Notebook")).toBeInTheDocument();
     expect(screen.getByText("2")).toBeInTheDocument();
     expect(screen.getByText("1")).toBeInTheDocument();
 
-    const repoLink = screen.getByLabelText("View FMML Project & Labs on GitHub");
+    const repoLink = screen.getByLabelText(
+      "View CareerLens Ai Powered career Intelligence on GitHub"
+    );
     expect(repoLink).toHaveAttribute(
       "href",
-      "https://github.com/AbhiramSakha/FMML_Project_and_Labs"
+      "https://github.com/AbhiramSakha/CareerLens-Ai-Powered_career_Intelligence"
     );
 
-    const toggleBtn = screen.getByRole("button", {
-      name: /Show All Repositories \(2\)/i,
-    });
-    fireEvent.click(toggleBtn);
-    expect(screen.getByText("chemistry frontend")).toBeInTheDocument();
+    const demoLink = screen.getByLabelText(
+      "Open live demo for CareerLens Ai Powered career Intelligence"
+    );
+    expect(demoLink).toHaveAttribute("href", "https://careerlens-self.vercel.app");
+
+    // Switch to Featured tab
+    fireEvent.click(screen.getByRole("button", { name: /Featured \(1\)/i }));
+    expect(screen.getByText("FMML Project & Labs")).toBeInTheDocument();
+
+    // Switch to All tab
+    fireEvent.click(screen.getByRole("button", { name: /All \(2\)/i }));
+    expect(
+      screen.getByText("CareerLens Ai Powered career Intelligence")
+    ).toBeInTheDocument();
+    expect(screen.getByText("FMML Project & Labs")).toBeInTheDocument();
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(fetchMock).toHaveBeenCalledWith(
@@ -153,12 +183,14 @@ describe("Portfolio local projects.json integration", () => {
     fireEvent.click(screen.getByRole("button", { name: /Try Again/i }));
 
     await waitFor(() => {
-      expect(screen.getByText("FMML Project & Labs")).toBeInTheDocument();
+      expect(
+        screen.getByText("CareerLens Ai Powered career Intelligence")
+      ).toBeInTheDocument();
     });
     expect(fetchMock).toHaveBeenCalledTimes(2);
   });
 
-  it("loads GitHubSection stats from /projects.json without calling api.github.com and handles image errors", async () => {
+  it("renders native current streak and GitHubSection stats from /projects.json without api.github.com", async () => {
     const fetchMock = vi.fn().mockResolvedValue({
       ok: true,
       json: async () => mockProjectsPayload,
@@ -168,12 +200,13 @@ describe("Portfolio local projects.json integration", () => {
     renderWithQuery(<GitHubSection />);
 
     await waitFor(() => {
-      expect(screen.getByText("48")).toBeInTheDocument();
+      expect(screen.getByText("49")).toBeInTheDocument();
     });
 
-    expect(screen.getByText("1,660+")).toBeInTheDocument();
-    expect(screen.getByText("5")).toBeInTheDocument();
-    expect(screen.getByText("3")).toBeInTheDocument(); // 2 + 1 stars in mock payload
+    expect(screen.getByText("303-day active streak")).toBeInTheDocument();
+    expect(screen.getByText("Current GitHub Streak")).toBeInTheDocument();
+    expect(screen.getByText("Active Today")).toBeInTheDocument();
+    expect(screen.getByText("Since Feb 10, 2026")).toBeInTheDocument();
 
     for (const [url] of fetchMock.mock.calls) {
       expect(String(url)).not.toContain("api.github.com");
@@ -200,7 +233,9 @@ describe("Portfolio local projects.json integration", () => {
     expect(screen.getByText("Get In")).toBeInTheDocument();
 
     await waitFor(() => {
-      expect(screen.getByText("FMML Project & Labs")).toBeInTheDocument();
+      expect(
+        screen.getByText("CareerLens Ai Powered career Intelligence")
+      ).toBeInTheDocument();
     });
 
     expect(fetchMock).toHaveBeenCalledTimes(1);

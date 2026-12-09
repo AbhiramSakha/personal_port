@@ -11,6 +11,20 @@ export interface GitHubProfile {
   html_url: string;
 }
 
+export interface StreakDay {
+  date: string;
+  level: number;
+}
+
+export interface GitHubStreak {
+  current: number;
+  longest: number;
+  startDate: string | null;
+  lastActiveDate: string | null;
+  activeToday: boolean;
+  recentDays?: StreakDay[];
+}
+
 export interface LanguageStat {
   name: string;
   pct: number;
@@ -31,12 +45,14 @@ export interface ProjectRepo {
   updated_at?: string;
   fork: boolean;
   featured: boolean;
+  present?: boolean;
 }
 
 export interface ProjectsData {
   username: string;
   updatedAt: string;
   profile: GitHubProfile;
+  streak?: GitHubStreak;
   languages: LanguageStat[];
   repositories: ProjectRepo[];
 }

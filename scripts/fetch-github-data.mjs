@@ -10,10 +10,88 @@ const OUTPUT_PATH = path.join(ROOT_DIR, "public", "projects.json");
 const GITHUB_USERNAME = process.env.GITHUB_USERNAME || "AbhiramSakha";
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || "";
 
-// Curated display metadata for featured portfolio repositories so automated
-// refreshes preserve clean titles, descriptions, and tech tags while updating
-// stars, forks, languages, and new repositories from GitHub.
+// Curated display metadata so featured and active portfolio repositories
+// keep clean titles, descriptions, and tech tags while stars, forks,
+// languages, and timestamps stay synced from GitHub.
 const CURATED_REPOS = {
+  "chemistry-frontend": {
+    displayName: "Chemistry Frontend",
+    description:
+      "Interactive frontend web application built with JavaScript for exploring chemistry concepts and workflows.",
+    tech: ["JavaScript", "Frontend", "Web App"],
+  },
+  PowerBi_retail_sales: {
+    displayName: "Power BI Retail Sales",
+    description:
+      "Retail sales analytics and Python data processing pipeline paired with Power BI insights and reporting.",
+    tech: ["Python", "Power BI", "Data Analytics"],
+  },
+  "Air-Quality-checker": {
+    displayName: "Air Quality Checker",
+    description:
+      "Web application for monitoring and checking air quality metrics with a clean responsive interface.",
+    tech: ["HTML", "CSS", "JavaScript"],
+  },
+  "Learning-Courses": {
+    displayName: "Learning Courses",
+    description:
+      "Curated web interface showcasing structured learning courses, modules, and interactive study resources.",
+    tech: ["HTML", "CSS", "Web Design"],
+  },
+  Mvr: {
+    displayName: "MVR Web Project",
+    description:
+      "Modern responsive web interface crafted with custom CSS styling and clean component structure.",
+    tech: ["CSS", "HTML", "Responsive UI"],
+  },
+  "ai-generator": {
+    displayName: "AI Generator",
+    description:
+      "AI-powered web application interface for generating and previewing intelligent outputs.",
+    tech: ["CSS", "JavaScript", "AI"],
+  },
+  Sample_Jarvis_Preparetion: {
+    displayName: "Jarvis Assistant Prototype",
+    description:
+      "Python-based personal voice/automation assistant prototype exploring task execution and AI workflows.",
+    tech: ["Python", "Automation", "AI"],
+  },
+  Octacept: {
+    displayName: "Octacept",
+    description:
+      "TypeScript web application engineered with modern component architecture and responsive styling.",
+    tech: ["TypeScript", "React", "Web App"],
+  },
+  Techsaksham_Train: {
+    displayName: "TechSaksham AI/ML Training",
+    description:
+      "Machine learning notebooks and applied data science exercises built during the TechSaksham training program.",
+    tech: ["Python", "Jupyter", "Machine Learning"],
+  },
+  Unstop_100_days_Challenge: {
+    displayName: "Unstop 100 Days Challenge",
+    description:
+      "Python algorithmic problem-solving and daily coding challenge solutions for the 100-day coding streak.",
+    tech: ["Python", "DSA", "Problem Solving"],
+  },
+  Hospital_Management: {
+    displayName: "Hospital Management System",
+    description:
+      "TypeScript application for managing hospital operations, patient workflows, and scheduling.",
+    tech: ["TypeScript", "React", "Full Stack"],
+  },
+  personal_port: {
+    displayName: "Personal Portfolio",
+    description:
+      "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
+    tech: ["TypeScript", "React", "TailwindCSS"],
+  },
+  "Smart-Task": {
+    displayName: "Smart Task",
+    description:
+      "Task management web application designed for organizing daily productivity and tracking priorities.",
+    tech: ["HTML", "CSS", "JavaScript"],
+  },
   FMML_Project_and_Labs: {
     displayName: "FMML Project & Labs",
     description:
@@ -117,17 +195,70 @@ async function fetchJson(url) {
   return res.json();
 }
 
-async function fetchContributionsCount(username) {
+function parseStreakFromContributionsHtml(html) {
+  const cellMatches = [...html.matchAll(/<td[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*>/g)];
+  const cells = cellMatches
+    .map((m) => {
+      const tag = m[0];
+      const date = m[1];
+      const levelMatch = tag.match(/data-level="(\d+)"/);
+      const level = levelMatch ? parseInt(levelMatch[1], 10) : 0;
+      return { date, level };
+    })
+    .sort((a, b) => a.date.localeCompare(b.date));
+
+  if (cells.length === 0) {
+    return null;
+  }
+
+  let idx = cells.length - 1;
+  const activeToday = cells[idx].level > 0;
+  if (cells[idx].level === 0) {
+    idx -= 1;
+  }
+
+  let current = 0;
+  let startDate = null;
+  const lastActiveDate = idx >= 0 && cells[idx].level > 0 ? cells[idx].date : null;
+  while (idx >= 0 && cells[idx].level > 0) {
+    startDate = cells[idx].date;
+    current += 1;
+    idx -= 1;
+  }
+
+  let longest = 0;
+  let running = 0;
+  for (const cell of cells) {
+    if (cell.level > 0) {
+      running += 1;
+      if (running > longest) {
+        longest = running;
+      }
+    } else {
+      running = 0;
+    }
+  }
+
+  return {
+    current,
+    longest,
+    startDate,
+    lastActiveDate,
+    activeToday,
+    recentDays: cells.slice(-14),
+  };
+}
+
+async function fetchContributionsAndStreak(username) {
   try {
     const html = await fetchText(`https://github.com/users/${username}/contributions`);
     const match = html.match(/([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year/i);
-    if (match) {
-      return parseInt(match[1].replace(/,/g, ""), 10);
-    }
+    const contributions = match ? parseInt(match[1].replace(/,/g, ""), 10) : null;
+    const streak = parseStreakFromContributionsHtml(html);
+    return { contributions, streak };
   } catch {
-    // ignore and let caller fall back
+    return { contributions: null, streak: null };
   }
-  return null;
 }
 
 async function fetchViaGitHubRestApi(username) {
@@ -144,7 +275,7 @@ async function fetchViaGitHubRestApi(username) {
     page += 1;
   }
 
-  const contributions = await fetchContributionsCount(username);
+  const { contributions, streak } = await fetchContributionsAndStreak(username);
 
   return {
     profile: {
@@ -156,6 +287,7 @@ async function fetchViaGitHubRestApi(username) {
       contributions: contributions ?? 1660,
       html_url: user.html_url || `https://github.com/${username}`,
     },
+    streak,
     rawRepos: repos.map((repo) => ({
       name: repo.name,
       description: repo.description || "",
@@ -165,7 +297,7 @@ async function fetchViaGitHubRestApi(username) {
       forks: repo.forks_count || 0,
       html_url: repo.html_url,
       homepage: repo.homepage || "",
-      updated_at: repo.updated_at || repo.pushed_at || "",
+      updated_at: repo.pushed_at || repo.updated_at || "",
       fork: Boolean(repo.fork),
     })),
   };
@@ -217,7 +349,7 @@ async function fetchViaPublicHtml(username) {
     page += 1;
   }
 
-  const contributions = await fetchContributionsCount(username);
+  const { contributions, streak } = await fetchContributionsAndStreak(username);
 
   return {
     profile: {
@@ -229,6 +361,7 @@ async function fetchViaPublicHtml(username) {
       contributions: contributions ?? 1660,
       html_url: `https://github.com/${username}`,
     },
+    streak,
     rawRepos,
   };
 }
@@ -306,19 +439,30 @@ function normalizeRepositories(rawRepos) {
       updated_at: repo.updated_at || "",
       fork: Boolean(repo.fork),
       featured: Boolean(curated.featured),
+      present: false,
     };
   });
 
-  const featuredOrder = Object.keys(CURATED_REPOS);
+  // Present repositories order: original (non-fork) repos sorted by most recently updated
   normalized.sort((a, b) => {
-    if (a.featured && b.featured) {
-      return featuredOrder.indexOf(a.name) - featuredOrder.indexOf(b.name);
-    }
-    if (a.featured !== b.featured) return a.featured ? -1 : 1;
     if (a.fork !== b.fork) return a.fork ? 1 : -1;
-    if (b.stars !== a.stars) return b.stars - a.stars;
-    return (b.updated_at || "").localeCompare(a.updated_at || "");
+    const dateDiff = (b.updated_at || "").localeCompare(a.updated_at || "");
+    if (dateDiff !== 0) return dateDiff;
+    return (b.stars || 0) - (a.stars || 0);
   });
+
+  // Mark top 6 most recent non-fork project repos (excluding the profile README repo) as present
+  let presentCount = 0;
+  for (const repo of normalized) {
+    if (
+      !repo.fork &&
+      repo.name.toLowerCase() !== GITHUB_USERNAME.toLowerCase() &&
+      presentCount < 6
+    ) {
+      repo.present = true;
+      presentCount += 1;
+    }
+  }
 
   return normalized;
 }
@@ -342,12 +486,22 @@ async function main() {
   const totalStars = repositories.reduce((sum, r) => sum + (r.stars || 0), 0);
   const languages = buildLanguagesSummary(repositories);
 
+  const streak = fetched.streak || {
+    current: 0,
+    longest: 0,
+    startDate: null,
+    lastActiveDate: null,
+    activeToday: false,
+    recentDays: [],
+  };
+
   const coreData = {
     username: GITHUB_USERNAME,
     profile: {
       ...fetched.profile,
       total_stars: totalStars,
     },
+    streak,
     languages,
     repositories,
   };
@@ -369,6 +523,7 @@ async function main() {
     username: coreData.username,
     updatedAt: new Date().toISOString(),
     profile: coreData.profile,
+    streak: coreData.streak,
     languages: coreData.languages,
     repositories: coreData.repositories,
   };
@@ -376,7 +531,7 @@ async function main() {
   fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });
   fs.writeFileSync(OUTPUT_PATH, JSON.stringify(payload, null, 2) + "\n", "utf8");
   console.log(
-    `Wrote ${repositories.length} repositories (${totalStars} total stars) to ${OUTPUT_PATH}`
+    `Wrote ${repositories.length} repositories (${totalStars} total stars, ${streak.current}-day streak) to ${OUTPUT_PATH}`
   );
 }
 
