@@ -1,27 +1,23 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-09T19:58:23.065Z",
+  "updatedAt": "2026-12-10T13:01:25.242Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
     "public_repos": 49,
     "followers": 5,
     "following": 0,
-    "contributions": 1665,
+    "contributions": 1671,
     "html_url": "https://github.com/AbhiramSakha",
     "total_stars": 21
   },
   "streak": {
-    "current": 303,
-    "longest": 303,
+    "current": 304,
+    "longest": 304,
     "startDate": "2026-02-10",
-    "lastActiveDate": "2026-12-09",
+    "lastActiveDate": "2026-12-10",
     "activeToday": true,
     "recentDays": [
-      {
-        "date": "2026-11-26",
-        "level": 1
-      },
       {
         "date": "2026-11-27",
         "level": 1
@@ -73,6 +69,10 @@
       {
         "date": "2026-12-09",
         "level": 1
+      },
+      {
+        "date": "2026-12-10",
+        "level": 1
       }
     ]
   },
@@ -116,6 +116,25 @@
   ],
   "repositories": [
     {
+      "name": "Octacept",
+      "displayName": "Octacept",
+      "description": "TypeScript web application engineered with modern component architecture and responsive styling.",
+      "tech": [
+        "TypeScript",
+        "React",
+        "Web App"
+      ],
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/Octacept",
+      "homepage": "",
+      "updated_at": "2026-12-10T07:20:50Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
       "name": "AbhiramSakha",
       "displayName": "AbhiramSakha",
       "description": "Public GitHub repository by AbhiramSakha.",
@@ -127,29 +146,10 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
       "homepage": "",
-      "updated_at": "2026-12-09T10:47:13Z",
+      "updated_at": "2026-12-10T07:09:55Z",
       "fork": false,
       "featured": false,
       "present": false
-    },
-    {
-      "name": "personal_port",
-      "displayName": "Personal Portfolio",
-      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
-      "tech": [
-        "TypeScript",
-        "React",
-        "TailwindCSS"
-      ],
-      "language": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/personal_port",
-      "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-09T02:59:30Z",
-      "fork": false,
-      "featured": false,
-      "present": true
     },
     {
       "name": "CareerLens-Ai-Powered_career_Intelligence",
@@ -163,7 +163,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/CareerLens-Ai-Powered_career_Intelligence",
       "homepage": "https://careerlens-self.vercel.app",
-      "updated_at": "2026-12-09T02:24:41Z",
+      "updated_at": "2026-12-10T07:09:03Z",
       "fork": false,
       "featured": false,
       "present": true
@@ -180,7 +180,26 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
       "homepage": "",
-      "updated_at": "2026-12-09T01:50:19Z",
+      "updated_at": "2026-12-10T06:20:33Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
+      "name": "personal_port",
+      "displayName": "Personal Portfolio",
+      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
+      "tech": [
+        "TypeScript",
+        "React",
+        "TailwindCSS"
+      ],
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/personal_port",
+      "homepage": "https://personal-port-lovat-nine.vercel.app",
+      "updated_at": "2026-12-09T19:58:24Z",
       "fork": false,
       "featured": false,
       "present": true
@@ -240,7 +259,7 @@
       "updated_at": "2026-12-06T04:05:38Z",
       "fork": false,
       "featured": false,
-      "present": true
+      "present": false
     },
     {
       "name": "Learning-Courses",
@@ -314,25 +333,6 @@
       "html_url": "https://github.com/AbhiramSakha/Sample_Jarvis_Preparetion",
       "homepage": "",
       "updated_at": "2026-11-28T05:35:42Z",
-      "fork": false,
-      "featured": false,
-      "present": false
-    },
-    {
-      "name": "Octacept",
-      "displayName": "Octacept",
-      "description": "TypeScript web application engineered with modern component architecture and responsive styling.",
-      "tech": [
-        "TypeScript",
-        "React",
-        "Web App"
-      ],
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/Octacept",
-      "homepage": "",
-      "updated_at": "2026-10-27T07:15:11Z",
       "fork": false,
       "featured": false,
       "present": false
