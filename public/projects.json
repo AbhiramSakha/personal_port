@@ -1,27 +1,23 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-13T11:43:06.027Z",
+  "updatedAt": "2026-12-14T03:16:16.329Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
     "public_repos": 49,
     "followers": 5,
     "following": 0,
-    "contributions": 1674,
+    "contributions": 1664,
     "html_url": "https://github.com/AbhiramSakha",
     "total_stars": 21
   },
   "streak": {
-    "current": 307,
-    "longest": 307,
+    "current": 308,
+    "longest": 308,
     "startDate": "2026-02-10",
-    "lastActiveDate": "2026-12-13",
+    "lastActiveDate": "2026-12-14",
     "activeToday": true,
     "recentDays": [
-      {
-        "date": "2026-11-30",
-        "level": 1
-      },
       {
         "date": "2026-12-01",
         "level": 1
@@ -73,6 +69,10 @@
       {
         "date": "2026-12-13",
         "level": 1
+      },
+      {
+        "date": "2026-12-14",
+        "level": 1
       }
     ]
   },
@@ -116,23 +116,6 @@
   ],
   "repositories": [
     {
-      "name": "AbhiramSakha",
-      "displayName": "AbhiramSakha",
-      "description": "Public GitHub repository by AbhiramSakha.",
-      "tech": [
-        "GitHub"
-      ],
-      "language": "Other",
-      "stars": 1,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
-      "homepage": "",
-      "updated_at": "2026-12-13T04:10:26Z",
-      "fork": false,
-      "featured": false,
-      "present": false
-    },
-    {
       "name": "GFG_problem_of_the_day",
       "displayName": "GFG problem of the day",
       "description": "Public GitHub repository by AbhiramSakha.",
@@ -144,7 +127,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
       "homepage": "",
-      "updated_at": "2026-12-13T00:05:28Z",
+      "updated_at": "2026-12-14T02:37:27Z",
       "fork": false,
       "featured": false,
       "present": true
@@ -163,10 +146,27 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/personal_port",
       "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-12T21:35:09Z",
+      "updated_at": "2026-12-13T11:43:07Z",
       "fork": false,
       "featured": false,
       "present": true
+    },
+    {
+      "name": "AbhiramSakha",
+      "displayName": "AbhiramSakha",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
+      "homepage": "",
+      "updated_at": "2026-12-13T04:10:26Z",
+      "fork": false,
+      "featured": false,
+      "present": false
     },
     {
       "name": "Octacept",
