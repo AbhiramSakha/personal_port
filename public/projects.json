@@ -1,27 +1,23 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-15T00:34:07.618Z",
+  "updatedAt": "2026-12-16T01:54:41.119Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
     "public_repos": 49,
     "followers": 5,
     "following": 0,
-    "contributions": 1664,
+    "contributions": 1666,
     "html_url": "https://github.com/AbhiramSakha",
     "total_stars": 21
   },
   "streak": {
-    "current": 308,
-    "longest": 308,
+    "current": 310,
+    "longest": 310,
     "startDate": "2026-02-10",
-    "lastActiveDate": "2026-12-14",
-    "activeToday": false,
+    "lastActiveDate": "2026-12-16",
+    "activeToday": true,
     "recentDays": [
-      {
-        "date": "2026-12-02",
-        "level": 1
-      },
       {
         "date": "2026-12-03",
         "level": 1
@@ -72,7 +68,11 @@
       },
       {
         "date": "2026-12-15",
-        "level": 0
+        "level": 1
+      },
+      {
+        "date": "2026-12-16",
+        "level": 1
       }
     ]
   },
@@ -116,6 +116,23 @@
   ],
   "repositories": [
     {
+      "name": "GFG_problem_of_the_day",
+      "displayName": "GFG problem of the day",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
+      "homepage": "",
+      "updated_at": "2026-12-16T00:39:25Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
       "name": "AbhiramSakha",
       "displayName": "AbhiramSakha",
       "description": "Public GitHub repository by AbhiramSakha.",
@@ -127,7 +144,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
       "homepage": "",
-      "updated_at": "2026-12-14T03:35:36Z",
+      "updated_at": "2026-12-15T09:54:10Z",
       "fork": false,
       "featured": false,
       "present": false
@@ -146,24 +163,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/personal_port",
       "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-14T03:16:17Z",
-      "fork": false,
-      "featured": false,
-      "present": true
-    },
-    {
-      "name": "GFG_problem_of_the_day",
-      "displayName": "GFG problem of the day",
-      "description": "Public GitHub repository by AbhiramSakha.",
-      "tech": [
-        "GitHub"
-      ],
-      "language": "Other",
-      "stars": 1,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
-      "homepage": "",
-      "updated_at": "2026-12-14T02:37:27Z",
+      "updated_at": "2026-12-15T00:34:08Z",
       "fork": false,
       "featured": false,
       "present": true
