@@ -1,6 +1,6 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-17T04:41:20.034Z",
+  "updatedAt": "2026-12-17T12:23:33.021Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
@@ -116,8 +116,8 @@
   ],
   "repositories": [
     {
-      "name": "GFG_problem_of_the_day",
-      "displayName": "GFG problem of the day",
+      "name": "AbhiramSakha",
+      "displayName": "AbhiramSakha",
       "description": "Public GitHub repository by AbhiramSakha.",
       "tech": [
         "GitHub"
@@ -125,12 +125,12 @@
       "language": "Other",
       "stars": 1,
       "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
+      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
       "homepage": "",
-      "updated_at": "2026-12-17T01:29:28Z",
+      "updated_at": "2026-12-17T05:25:55Z",
       "fork": false,
       "featured": false,
-      "present": true
+      "present": false
     },
     {
       "name": "personal_port",
@@ -146,14 +146,14 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/personal_port",
       "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-16T23:45:29Z",
+      "updated_at": "2026-12-17T04:41:20Z",
       "fork": false,
       "featured": false,
       "present": true
     },
     {
-      "name": "AbhiramSakha",
-      "displayName": "AbhiramSakha",
+      "name": "GFG_problem_of_the_day",
+      "displayName": "GFG problem of the day",
       "description": "Public GitHub repository by AbhiramSakha.",
       "tech": [
         "GitHub"
@@ -161,12 +161,12 @@
       "language": "Other",
       "stars": 1,
       "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
+      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
       "homepage": "",
-      "updated_at": "2026-12-16T05:47:41Z",
+      "updated_at": "2026-12-17T01:29:28Z",
       "fork": false,
       "featured": false,
-      "present": false
+      "present": true
     },
     {
       "name": "Octacept",
