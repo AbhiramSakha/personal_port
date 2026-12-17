@@ -1,6 +1,6 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-17T12:23:33.021Z",
+  "updatedAt": "2026-12-17T21:47:15.023Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
@@ -116,6 +116,25 @@
   ],
   "repositories": [
     {
+      "name": "personal_port",
+      "displayName": "Personal Portfolio",
+      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
+      "tech": [
+        "TypeScript",
+        "React",
+        "TailwindCSS"
+      ],
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/personal_port",
+      "homepage": "https://personal-port-lovat-nine.vercel.app",
+      "updated_at": "2026-12-17T12:23:34Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
       "name": "AbhiramSakha",
       "displayName": "AbhiramSakha",
       "description": "Public GitHub repository by AbhiramSakha.",
@@ -131,25 +150,6 @@
       "fork": false,
       "featured": false,
       "present": false
-    },
-    {
-      "name": "personal_port",
-      "displayName": "Personal Portfolio",
-      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
-      "tech": [
-        "TypeScript",
-        "React",
-        "TailwindCSS"
-      ],
-      "language": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/personal_port",
-      "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-17T04:41:20Z",
-      "fork": false,
-      "featured": false,
-      "present": true
     },
     {
       "name": "GFG_problem_of_the_day",
