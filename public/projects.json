@@ -1,27 +1,23 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-17T21:47:15.023Z",
+  "updatedAt": "2026-12-18T03:57:17.369Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
     "public_repos": 49,
     "followers": 5,
     "following": 0,
-    "contributions": 1667,
+    "contributions": 1668,
     "html_url": "https://github.com/AbhiramSakha",
     "total_stars": 21
   },
   "streak": {
-    "current": 311,
-    "longest": 311,
+    "current": 312,
+    "longest": 312,
     "startDate": "2026-02-10",
-    "lastActiveDate": "2026-12-17",
+    "lastActiveDate": "2026-12-18",
     "activeToday": true,
     "recentDays": [
-      {
-        "date": "2026-12-04",
-        "level": 1
-      },
       {
         "date": "2026-12-05",
         "level": 1
@@ -73,6 +69,10 @@
       {
         "date": "2026-12-17",
         "level": 1
+      },
+      {
+        "date": "2026-12-18",
+        "level": 1
       }
     ]
   },
@@ -116,6 +116,23 @@
   ],
   "repositories": [
     {
+      "name": "GFG_problem_of_the_day",
+      "displayName": "GFG problem of the day",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
+      "homepage": "",
+      "updated_at": "2026-12-18T02:42:17Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
       "name": "personal_port",
       "displayName": "Personal Portfolio",
       "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
@@ -129,7 +146,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/personal_port",
       "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-17T12:23:34Z",
+      "updated_at": "2026-12-17T21:47:16Z",
       "fork": false,
       "featured": false,
       "present": true
@@ -150,23 +167,6 @@
       "fork": false,
       "featured": false,
       "present": false
-    },
-    {
-      "name": "GFG_problem_of_the_day",
-      "displayName": "GFG problem of the day",
-      "description": "Public GitHub repository by AbhiramSakha.",
-      "tech": [
-        "GitHub"
-      ],
-      "language": "Other",
-      "stars": 1,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
-      "homepage": "",
-      "updated_at": "2026-12-17T01:29:28Z",
-      "fork": false,
-      "featured": false,
-      "present": true
     },
     {
       "name": "Octacept",
