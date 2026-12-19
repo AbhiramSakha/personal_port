@@ -1,6 +1,6 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-19T16:31:46.284Z",
+  "updatedAt": "2026-12-19T20:52:51.130Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
@@ -116,6 +116,23 @@
   ],
   "repositories": [
     {
+      "name": "AbhiramSakha",
+      "displayName": "AbhiramSakha",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
+      "homepage": "",
+      "updated_at": "2026-12-19T16:50:09Z",
+      "fork": false,
+      "featured": false,
+      "present": false
+    },
+    {
       "name": "personal_port",
       "displayName": "Personal Portfolio",
       "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
@@ -129,7 +146,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/personal_port",
       "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-19T11:29:57Z",
+      "updated_at": "2026-12-19T16:31:47Z",
       "fork": false,
       "featured": false,
       "present": true
@@ -150,23 +167,6 @@
       "fork": false,
       "featured": false,
       "present": true
-    },
-    {
-      "name": "AbhiramSakha",
-      "displayName": "AbhiramSakha",
-      "description": "Public GitHub repository by AbhiramSakha.",
-      "tech": [
-        "GitHub"
-      ],
-      "language": "Other",
-      "stars": 1,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
-      "homepage": "",
-      "updated_at": "2026-12-19T04:43:05Z",
-      "fork": false,
-      "featured": false,
-      "present": false
     },
     {
       "name": "Octacept",
