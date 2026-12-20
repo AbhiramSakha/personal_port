@@ -1,22 +1,22 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-20T03:41:44.814Z",
+  "updatedAt": "2026-12-20T11:38:57.559Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
     "public_repos": 49,
     "followers": 5,
     "following": 0,
-    "contributions": 1669,
+    "contributions": 1670,
     "html_url": "https://github.com/AbhiramSakha",
     "total_stars": 21
   },
   "streak": {
-    "current": 313,
-    "longest": 313,
+    "current": 314,
+    "longest": 314,
     "startDate": "2026-02-10",
-    "lastActiveDate": "2026-12-19",
-    "activeToday": false,
+    "lastActiveDate": "2026-12-20",
+    "activeToday": true,
     "recentDays": [
       {
         "date": "2026-12-07",
@@ -72,7 +72,7 @@
       },
       {
         "date": "2026-12-20",
-        "level": 0
+        "level": 1
       }
     ]
   },
@@ -116,20 +116,18 @@
   ],
   "repositories": [
     {
-      "name": "personal_port",
-      "displayName": "Personal Portfolio",
-      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
+      "name": "GFG_problem_of_the_day",
+      "displayName": "GFG problem of the day",
+      "description": "Public GitHub repository by AbhiramSakha.",
       "tech": [
-        "TypeScript",
-        "React",
-        "TailwindCSS"
+        "GitHub"
       ],
-      "language": "TypeScript",
-      "stars": 2,
+      "language": "Other",
+      "stars": 1,
       "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/personal_port",
-      "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-19T20:52:52Z",
+      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
+      "homepage": "",
+      "updated_at": "2026-12-20T04:42:29Z",
       "fork": false,
       "featured": false,
       "present": true
@@ -146,24 +144,26 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
       "homepage": "",
-      "updated_at": "2026-12-19T16:50:09Z",
+      "updated_at": "2026-12-20T04:31:56Z",
       "fork": false,
       "featured": false,
       "present": false
     },
     {
-      "name": "GFG_problem_of_the_day",
-      "displayName": "GFG problem of the day",
-      "description": "Public GitHub repository by AbhiramSakha.",
+      "name": "personal_port",
+      "displayName": "Personal Portfolio",
+      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
       "tech": [
-        "GitHub"
+        "TypeScript",
+        "React",
+        "TailwindCSS"
       ],
-      "language": "Other",
-      "stars": 1,
+      "language": "TypeScript",
+      "stars": 2,
       "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
-      "homepage": "",
-      "updated_at": "2026-12-19T05:05:51Z",
+      "html_url": "https://github.com/AbhiramSakha/personal_port",
+      "homepage": "https://personal-port-lovat-nine.vercel.app",
+      "updated_at": "2026-12-20T03:41:45Z",
       "fork": false,
       "featured": false,
       "present": true
