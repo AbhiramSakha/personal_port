@@ -1,6 +1,6 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-20T21:06:40.675Z",
+  "updatedAt": "2026-12-21T03:58:53.345Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
@@ -16,12 +16,8 @@
     "longest": 314,
     "startDate": "2026-02-10",
     "lastActiveDate": "2026-12-20",
-    "activeToday": true,
+    "activeToday": false,
     "recentDays": [
-      {
-        "date": "2026-12-07",
-        "level": 2
-      },
       {
         "date": "2026-12-08",
         "level": 1
@@ -73,6 +69,10 @@
       {
         "date": "2026-12-20",
         "level": 1
+      },
+      {
+        "date": "2026-12-21",
+        "level": 0
       }
     ]
   },
@@ -116,6 +116,25 @@
   ],
   "repositories": [
     {
+      "name": "personal_port",
+      "displayName": "Personal Portfolio",
+      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
+      "tech": [
+        "TypeScript",
+        "React",
+        "TailwindCSS"
+      ],
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/personal_port",
+      "homepage": "https://personal-port-lovat-nine.vercel.app",
+      "updated_at": "2026-12-20T21:06:41Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
       "name": "AbhiramSakha",
       "displayName": "AbhiramSakha",
       "description": "Public GitHub repository by AbhiramSakha.",
@@ -131,25 +150,6 @@
       "fork": false,
       "featured": false,
       "present": false
-    },
-    {
-      "name": "personal_port",
-      "displayName": "Personal Portfolio",
-      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
-      "tech": [
-        "TypeScript",
-        "React",
-        "TailwindCSS"
-      ],
-      "language": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/personal_port",
-      "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-20T16:50:20Z",
-      "fork": false,
-      "featured": false,
-      "present": true
     },
     {
       "name": "GFG_problem_of_the_day",
