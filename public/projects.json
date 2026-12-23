@@ -1,6 +1,6 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-22T22:44:26.310Z",
+  "updatedAt": "2026-12-23T04:49:22.309Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
@@ -16,12 +16,8 @@
     "longest": 316,
     "startDate": "2026-02-10",
     "lastActiveDate": "2026-12-22",
-    "activeToday": true,
+    "activeToday": false,
     "recentDays": [
-      {
-        "date": "2026-12-09",
-        "level": 1
-      },
       {
         "date": "2026-12-10",
         "level": 1
@@ -73,6 +69,10 @@
       {
         "date": "2026-12-22",
         "level": 1
+      },
+      {
+        "date": "2026-12-23",
+        "level": 0
       }
     ]
   },
@@ -129,7 +129,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/personal_port",
       "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-22T13:29:44Z",
+      "updated_at": "2026-12-22T22:44:27Z",
       "fork": false,
       "featured": false,
       "present": true
