@@ -1,6 +1,6 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-24T13:15:05.787Z",
+  "updatedAt": "2026-12-24T22:29:25.041Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
@@ -116,23 +116,6 @@
   ],
   "repositories": [
     {
-      "name": "GFG_problem_of_the_day",
-      "displayName": "GFG problem of the day",
-      "description": "Public GitHub repository by AbhiramSakha.",
-      "tech": [
-        "GitHub"
-      ],
-      "language": "Other",
-      "stars": 1,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
-      "homepage": "",
-      "updated_at": "2026-12-24T05:45:42Z",
-      "fork": false,
-      "featured": false,
-      "present": true
-    },
-    {
       "name": "AbhiramSakha",
       "displayName": "AbhiramSakha",
       "description": "Public GitHub repository by AbhiramSakha.",
@@ -144,7 +127,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
       "homepage": "",
-      "updated_at": "2026-12-24T05:40:29Z",
+      "updated_at": "2026-12-24T18:33:36Z",
       "fork": false,
       "featured": false,
       "present": false
@@ -163,7 +146,24 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/personal_port",
       "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-24T04:54:16Z",
+      "updated_at": "2026-12-24T13:15:06Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
+      "name": "GFG_problem_of_the_day",
+      "displayName": "GFG problem of the day",
+      "description": "Public GitHub repository by AbhiramSakha.",
+      "tech": [
+        "GitHub"
+      ],
+      "language": "Other",
+      "stars": 1,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
+      "homepage": "",
+      "updated_at": "2026-12-24T05:45:42Z",
       "fork": false,
       "featured": false,
       "present": true
