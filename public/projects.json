@@ -1,22 +1,22 @@
 {
   "username": "AbhiramSakha",
-  "updatedAt": "2026-12-27T04:22:12.424Z",
+  "updatedAt": "2026-12-27T12:41:03.765Z",
   "profile": {
     "name": "AbhiramSakha",
     "bio": "Fresher | Data Analytics & AI | Python, SQL, Flask | Open to Opportunities\r\n",
     "public_repos": 49,
     "followers": 5,
     "following": 0,
-    "contributions": 1676,
+    "contributions": 1677,
     "html_url": "https://github.com/AbhiramSakha",
     "total_stars": 21
   },
   "streak": {
-    "current": 320,
-    "longest": 320,
+    "current": 321,
+    "longest": 321,
     "startDate": "2026-02-10",
-    "lastActiveDate": "2026-12-26",
-    "activeToday": false,
+    "lastActiveDate": "2026-12-27",
+    "activeToday": true,
     "recentDays": [
       {
         "date": "2026-12-14",
@@ -72,7 +72,7 @@
       },
       {
         "date": "2026-12-27",
-        "level": 0
+        "level": 1
       }
     ]
   },
@@ -116,25 +116,6 @@
   ],
   "repositories": [
     {
-      "name": "personal_port",
-      "displayName": "Personal Portfolio",
-      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
-      "tech": [
-        "TypeScript",
-        "React",
-        "TailwindCSS"
-      ],
-      "language": "TypeScript",
-      "stars": 2,
-      "forks": 0,
-      "html_url": "https://github.com/AbhiramSakha/personal_port",
-      "homepage": "https://personal-port-lovat-nine.vercel.app",
-      "updated_at": "2026-12-26T21:24:05Z",
-      "fork": false,
-      "featured": false,
-      "present": true
-    },
-    {
       "name": "AbhiramSakha",
       "displayName": "AbhiramSakha",
       "description": "Public GitHub repository by AbhiramSakha.",
@@ -146,7 +127,7 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/AbhiramSakha",
       "homepage": "",
-      "updated_at": "2026-12-26T05:26:23Z",
+      "updated_at": "2026-12-27T05:13:36Z",
       "fork": false,
       "featured": false,
       "present": false
@@ -163,7 +144,26 @@
       "forks": 0,
       "html_url": "https://github.com/AbhiramSakha/GFG_problem_of_the_day",
       "homepage": "",
-      "updated_at": "2026-12-26T02:33:54Z",
+      "updated_at": "2026-12-27T05:00:32Z",
+      "fork": false,
+      "featured": false,
+      "present": true
+    },
+    {
+      "name": "personal_port",
+      "displayName": "Personal Portfolio",
+      "description": "Developer portfolio built with React, TypeScript, Tailwind CSS, and Framer Motion showcasing projects and GitHub activity.",
+      "tech": [
+        "TypeScript",
+        "React",
+        "TailwindCSS"
+      ],
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "html_url": "https://github.com/AbhiramSakha/personal_port",
+      "homepage": "https://personal-port-lovat-nine.vercel.app",
+      "updated_at": "2026-12-27T04:22:13Z",
       "fork": false,
       "featured": false,
       "present": true
